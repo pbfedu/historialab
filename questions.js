@@ -1350,8 +1350,760 @@ const CHAPTER_DATA = {
        { id: "m7_3", answer: "Corts", options: ["Corts", "Diputacions", "Juntes"] }
      ],
      exp: "El dret civil, l'oficialitat de la llengua i les Corts pròpies eren els tres pilars bàsics de la reivindicació autonòmica."
-   },
+   }
   },
+  8: {
+  id: 8,
+  title: "Capítol 8: Agricultura i Economia: De la Fam de Terres a la Febre d'Or (1830-1930)",
+  desc: "Banc de preguntes sobre la revolució agrària, la industrialització cotonera i siderúrgica, el ferrocarril, les mines i les transformacions financeres i socials",
+  color: "bg-duoGreen",
+  available: true,
+
+  // 1. LÍNIA DEL TEMPS COMPLETA (15 ESDEVENIMENTS CLAU)
+  timeline: [
+    { id: "t8_1", text: "Fàbrica Bonaplata i Cia", year: "1832-1833", icon: "fa-industry", exp: "Primer vapor industrial armat amb telers mecànics a Barcelona, incendiat el 1835 durant revoltes ludites." },
+    { id: "t8_2", text: "Desamortització de Mendizábal", year: "1836", icon: "fa-coins", exp: "Expropiació i subhasta de béns de l'Església per finançar la Guerra Carlina i Hisenda." },
+    { id: "t8_3", text: "1a Vaga General i Selfactines", year: "1855", icon: "fa-users-slash", exp: "Vaga general a Barcelona com a resposta a la introducció de noves màquines de filar mecàniques." },
+    { id: "t8_4", text: "Llei General de Ferrocarrils", year: "1855", icon: "fa-train", exp: "Regulació de la construcció ferroviària radial, atorgant franquícies d'importació de ferro estranger." },
+    { id: "t8_5", text: "Desamortització de Madoz", year: "1855", icon: "fa-land-mine-on", exp: "Privatització massiva dels béns comunals dels ajuntaments i de les ordes religioses." },
+    { id: "t8_6", text: "Llei de Bancs i Crèdit", year: "1856", icon: "fa-vault", exp: "Autorització per a la creació de societats de crèdit privades i reorganització bancària." },
+    { id: "t8_7", text: "La Fam del Cotó", year: "1862-1865", icon: "fa-wheat-awn-circle-exclamation", exp: "Paralització del subministrament de cotó en floca degut al bloqueig a la Guerra de Secessió dels EUA." },
+    { id: "t8_8", text: "Crac de la Borsa de Barcelona", year: "1866", icon: "fa-chart-line-down", exp: "Crisi financera i paralització de la construcció ferroviària per manca de rendibilitat." },
+    { id: "t8_9", text: "Llei de Mines i Creació Peseta", year: "1868", icon: "fa-gem", exp: "Desamortització del subsol per atorgar concessoins a companyies estrangeres i implantació de la peseta." },
+    { id: "t8_10", text: "Creació del Monopoli del Banco de España", year: "1874", icon: "fa-money-bill-1", exp: "Concessió del monopoli exclusiu d'emissió de bitllets al Banco de España." },
+    { id: "t8_11", text: "La Febre d'Or a Catalunya", year: "1875-1885", icon: "fa-coins", exp: "Etapa d'eufòria financera, inversió borsària i gran exportació de vi abans de l'arribada de la fil·loxera." },
+    { id: "t8_12", text: "Plaga de la Fil·loxera a Catalunya", year: "1879-1907", icon: "fa-bug", exp: "Destrucció de les vinyes catalanes que va desencadenar la crisi del contracte de rabassa morta." },
+    { id: "t8_13", text: "Aranzel Proteccionista Cánovas", year: "1891", icon: "fa-shield-halved", exp: "Imposició de tarifes proteccionistes a la importació, reservant el mercat colonial de Cuba i Filipines." },
+    { id: "t8_14", text: "Fundació de La Hispanosuiza i Asland", year: "1904", icon: "fa-car", exp: "Mostra de la Segona Revolució Industrial: producció automobilística i de ciment a Catalunya." },
+    { id: "t8_15", text: "Vaga de La Canadenca", year: "1919", icon: "fa-bolt", exp: "Vaga històrica del sector elèctric a Barcelona que va aconseguir la jornada laboral de 8 hores." }
+  ],
+
+  // 2. BANCO KAHOOT GRADUAT PER DIFICULTAT (16 PREGUNTES)
+  kahoot: [
+    // --- NIVELL FÀCIL ---
+    {
+      type: 'classic',
+      question: "[FÀCIL] Quin va ser el primer trajecte de ferrocarril peninsular inaugurat l'any 1848?",
+      options: [
+        { text: "Barcelona - Mataró", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Madrid - Aranjuez", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Langreo - Gijón", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Sevilla - Cadis", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "La línia Barcelona-Mataró va ser la primera de la Península, promoguda per Miquel Biada."
+    },
+    {
+      type: 'classic',
+      question: "[FÀCIL] Quin ministre del Sexenni Democràtic va introduir la peseta com a moneda única l'any 1868?",
+      options: [
+        { text: "Laureà Figuerola", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Juan Álvarez Mendizábal", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Pascual Madoz", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Raimundo Fernández Villaverde", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "Laureà Figuerola va implantar la peseta el 1868 per unificar el sistema monetari espanyol."
+    },
+    {
+      type: 'slider',
+      question: "[FÀCIL] En quin any es va inaugurar la fàbrica de cotó Bonaplata i Cia a Barcelona amb el primer motor de vapor?",
+      minYear: 1820, maxYear: 1850, targetYear: 1833,
+      exp: "La fàbrica Bonaplata va començar a funcionar amb màquina de vapor el 1833."
+    },
+    {
+      type: 'classic',
+      question: "[FÀCIL] Com es deia el contracte agrari de conreu de vinya que es dissolia quan morien dos terços dels ceps?",
+      options: [
+        { text: "Rabassa Morta", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Emfiteusi", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Masoveria", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Parceria", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "La rabassa morta era el contracte tradicional vinícola a Catalunya, font de gran conflictivitat social amb la fil·loxera."
+    },
+
+    // --- NIVELL MITJÀ ---
+    {
+      type: 'multi',
+      question: "[MITJÀ] Quines van ser les principals conseqüències de les desamortitzacions de Mendizábal (1836) i Madoz (1855)?",
+      options: [
+        { id: 'k8_1', text: "La terra va passar a mans de la noblesa i la burgesia terratinent", correct: true },
+        { id: 'k8_2', text: "Es va produir un repartiment equitatiu entre els jornalers pobres", correct: false },
+        { id: 'k8_3', text: "Els camperols van perdre l'ús tradicional dels recursos comunals", correct: true },
+        { id: 'k8_4', text: "Va augmentar la superfície conreada però no la productivitat tècnica", correct: true }
+      ],
+      exp: "Les desamortitzacions van privatitzar la terra sense beneficiar la pagesia pobra, consolidant el latifundisme."
+    },
+    {
+      type: 'classic',
+      question: "[MITJÀ] Per què les empreses cotoneres catalanes van traslladar moltes fàbriques als rius creant colònies industrials a partir dels anys 1860?",
+      options: [
+        { text: "Per aprofitar l'energia hidràulica davant l'alt cost del carbó importat", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Perquè a la costa estava prohibit l'ús de màquines de vapor", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Perquè els ports estaven bloquejats per la marina britànica", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Per la proximitat a les mines de ferro de la Cerdanya", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "La carència de carbó de qualitat a Catalunya va fer que molts fabricants optessin per l'energia hidràulica dels rius (Llobregat, Ter)."
+    },
+    {
+      type: 'slider',
+      question: "[MITJÀ] Quin any es va aprovar la Llei General de Ferrocarrils que va desencadenar la 'febre constructora' a Espanya?",
+      minYear: 1840, maxYear: 1870, targetYear: 1855,
+      exp: "La llei de 1855, sota el Bienni Progressista, va regular la concessió de línies i la importació de materials."
+    },
+    {
+      type: 'classic',
+      question: "[MITJÀ] Quin nom va rebre el període d'eufòria financera i borsària a Catalunya entre 1875 i 1885 descrit per Narcís Oller?",
+      options: [
+        { text: "La Febre d'Or", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "La Jamància", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "El Crac del Cotó", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "L'Era dels Vapors", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "La Febre d'Or va ser l'etapa d'expansió econòmica afavorida per l'exportació de vi a França i la prosperitat borsària."
+    },
+
+    // --- NIVELL DIFÍCIL ---
+    {
+      type: 'classic',
+      question: "[DIFÍCIL] Quina clàusula de la Llei de Ferrocarrils de 1855 va ser severament criticada pels industrials siderúrgics nacionals el 1862?",
+      options: [
+        { text: "La lliure importació de rails i material de ferro estranger sense pagar aranzels", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "L'obligació d'utilitzar únicament fusta de les forests estatals", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "La prohibició d'invertir capital estranger a les línies del nord", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "El pagament obligatori de taxes als ajuntaments pel pas de trens", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "La franquícia aranzelària va permetre importar ferro britànic i francès més barat, privant la siderúrgia espanyola de proveir el ferrocarril."
+    },
+    {
+      type: 'multi',
+      question: "[DIFÍCIL] Quins factors van permetre la consolidació de la siderúrgia basca a Biscaia a partir de la dècada de 1880?",
+      options: [
+        { id: 'k8_5', text: "Abundància de mineral de ferro de gran qualitat i baix contingut en fòsfor", correct: true },
+        { id: 'k8_6', text: "Creació de l'eix comercial Bilbao-Cardiff (exportació de ferro i importació de carbó galès)", correct: true },
+        { id: 'k8_7', text: "Troballa de grans mines de carbó de coc a les rodalies de Donostia", correct: false },
+        { id: 'k8_8', text: "Acumulació de capitals autòctons procedents de l'exportació minera", correct: true }
+      ],
+      exp: "Biscaia exportava ferro a Anglaterra i feia tornar els vaixells carregats de carbó de coc galès, més econòmic i de millor poder calorífic."
+    },
+    {
+      type: 'slider',
+      question: "[DIFÍCIL] Quin any es va aprovar la Llei de Mines que va permetre la desamortització del subsol i l'entrada massiva de capital estranger?",
+      minYear: 1850, maxYear: 1880, targetYear: 1868,
+      exp: "La Llei de Mines de 1868 va vendre o concedir explotacions a companyies britàniques (Riotinto) i franceses."
+    },
+    {
+      type: 'classic',
+      question: "[DIFÍCIL] Quin esdeveniment internacional va provocar la 'Fam del Cotó' a Catalunya entre 1862 i 1865?",
+      options: [
+        { text: "La Guerra de Secessió dels Estats Units", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "La Guerra de Crimea", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "La Unificació d'Itàlia", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "La Revolució Taiping a la Xina", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "El bloqueig dels ports del sud dels EUA va tallar l'exportació de cotó en floca, encarint la matèria primera i provocant el tancament de fàbriques."
+    },
+
+    // --- NIVELL MOLT DIFÍCIL / EXCEL·LÈNCIA PAU ---
+    {
+      type: 'classic',
+      question: "[EXCEL·LÈNCIA PAU] Quina va ser la raó principal de la fallida del model siderúrgic marcat pels Alts Forns de Màlaga a mitjan segle XIX?",
+      options: [
+        { text: "L'ús de carbó vegetal com a combustible, ineficient i car comparat amb el carbó mineral nord-europeu", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "La manca total de jaciments de mineral de ferro a Andalusia", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "La destrucció de les fàbriques durant la Segona Guerra Carlina", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "La competència directa de les fàbriques de ferro de Madrid", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "Màlaga no disposava de carbó mineral pròxim i utilitzava fusta/carbó vegetal, encarint els costos fins a fer inoperables els alts forns."
+    },
+    {
+      type: 'multi',
+      question: "[EXCEL·LÈNCIA PAU] Quines característiques tècniques i estructurals van dificultar que el ferrocarril espanyol articulés un mercat nacional eficient al segle XIX?",
+      options: [
+        { id: 'k8_9', text: "Disseny d'una xarxa radial amb centre a Madrid que aïllava les zones perifèriques més industrials", correct: true },
+        { id: 'k8_10', text: "Implantació d'un ample de via (1,67 m) superior a l'estàndard europeu (1,435 m)", correct: true },
+        { id: 'k8_11', text: "Prohibició absoluta del transport de mercaderies agràries en trens públics", correct: false },
+        { id: 'k8_12', text: "Baixa rendibilitat de les línies per la modesta capacitat de consum de la població agrària", correct: true }
+      ],
+      exp: "La xarxa radial, l'ample ibèric i la feble demanda de mercaderies van derivar en la crisi financera de 1866 i en un aïllament amb Europa."
+    },
+    {
+      type: 'slider',
+      question: "[EXCEL·LÈNCIA PAU] Quina proporció aproximada de la població activa espanyola continuava treballant en el sector agrícola a l'inici del segle XX (vers 1900)?",
+      minYear: 40, maxYear: 85, targetYear: 70,
+      exp: "Cap al 1900, prop del 70% de la població activa espanyola encara estava vinculada a l'agricultura tradicional."
+    },
+    {
+      type: 'classic',
+      question: "[EXCEL·LÈNCIA PAU] Quina mesura legislativa va permetre a les indústries tèxtils catalanes mantenir un monopoli quasi exclusiu del mercat colonial d'Ultramar entre 1891 i 1898?",
+      options: [
+        { text: "L'Aranzel Proteccionista de Cánovas de 1891", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "La Llei de Bases del Banc d'Espanya de 1874", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "El Tractat de Lliure Comerç amb Anglaterra de 1885", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "La Reial Cèdula de Comerç Indiano de 1833", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "L'Aranzel Cánovas de 1891 va encarir els productes estrangers a Cuba i Filipines, obligant les colònies a comprar teixits catalans."
+    }
+  ],
+
+  // 3. XARXA DE CONCEPTES I PROTAGONISTES (XAFARDERIA)
+  xafarderia: {
+    id: "canvis_economics_xarxa",
+    title: "La Xarxa de les Transformacions Econòmiques i Socials",
+    desc: "Relaciona cada figura o concepte amb el seu impacte en el desenvolupament econòmic.",
+    center: "La Revolució Industrial", centerRole: "Transformació Econòmica i Social (1830-1930)", icon: "fa-industry", color: "bg-duoGreen text-white",
+    slots: [
+      { id: "s1", label: "DESAMORTITZACIÓ CIVIL", relation: "Llei de 1855 que privatitza els béns comunals dels ajuntaments", correct: "Pascual Madoz", icon: "fa-land-mine-on" },
+      { id: "s2", label: "PROMOTOR FERROVIARI", relation: "Impulsor del primer ferrocarril Barcelona-Mataró (1848)", correct: "Miquel Biada", icon: "fa-train" },
+      { id: "s3", label: "DESAMORTITZACIÓ ECLESIÀSTICA", relation: "Decret de 1836 que ven propietats del clergat regular", correct: "Juan Á. Mendizábal", icon: "fa-coins" },
+      { id: "s4", label: "REFORMA MONETÀRIA", relation: "Implantació de la peseta com a moneda estatal (1868)", correct: "Laureà Figuerola", icon: "fa-money-bill-1" },
+      { id: "s5", label: "OBRERISME CATALÀ", relation: "Primer gran sindicat que unificava teixidors, filadors i jornalers", correct: "Tres Classes de Vapor", icon: "fa-users" },
+      { id: "s6", label: "LITERATURA DE LA FEBRE D'OR", relation: "Autor de la novel·la 'La febre d'or' sobre l'eufòria borsària", correct: "Narcís Oller", icon: "fa-book" }
+    ],
+    chars: [
+      { name: "Pascual Madoz", role: "Ministre Progressista (1855)" },
+      { name: "Miquel Biada", role: "Empresari Indià" },
+      { name: "Juan Á. Mendizábal", role: "Ministre d'Hisenda (1836)" },
+      { name: "Laureà Figuerola", role: "Economista i Ministre" },
+      { name: "Tres Classes de Vapor", role: "Sindicat Cotoner (1868)" },
+      { name: "Narcís Oller", role: "Escriptor Realista" }
+    ]
+  },
+  // 5. PARELLES DE CONCEPTES (CONECTA AMPLIAT)
+  conecta: [
+    { id: "c8_1", left: "Desamortització de Mendizábal (1836)", right: "Venda de propietats eclesiàstiques per finançar la guerra carlina i reduir el deute", exp: "Va expropiar els béns del clergat regular." },
+    { id: "c8_2", left: "Desamortització de Madoz (1855)", right: "Privatització dels béns comunals dels ajuntaments per finançar el ferrocarril", exp: "Va privatitzar les terres d'aprofitament veïnal." },
+    { id: "c8_3", left: "Eix Bilbao - Cardiff", right: "Exportació de ferro biscaí a Anglaterra i retorn de vaixells amb carbó de coc galès", exp: "Base de la consolidació de la siderúrgia basca." },
+    { id: "c8_4", left: "Llei de Mines de 1868", right: "Desamortització del subsol que va atorgar concessions a companyies financeres estrangeres", exp: "Va permetre l'explotació intensiva de jaciments com Riotinto." },
+    { id: "c8_5", left: "Colònies Industrials", right: "Recintes fabrils als rius amb habitatges, escola i església sota paternalisme patronal", exp: "Model de producció del tèxtil català per aprofitar l'energia hidràulica." },
+    { id: "c8_6", left: "La Canadenca (1919)", right: "Vaga general del sector elèctric a Barcelona que va conquerir la jornada de 8 hores", exp: "Fita històrica del sindicalisme de la CNT." }
+  ],
+
+  // 6. VERDADER O FALS (VERITAT AMPLIAT)
+  veritat: [
+    { id: "v8_1", statement: "El ferrocarril espanyol es va construir amb un ample de via idèntic al de la resta d'Europa per afavorir el comerç.", isTrue: false, exp: "Fals! Es va adoptar un ample ibèric (1,67 m) superior a l'europeu (1,435 m)." },
+    { id: "v8_2", statement: "La desamortització agrària va aconseguir convertir la majoria dels jornalers espanyols en petits propietaris pròspers.", isTrue: false, exp: "Fals! La terra va ser comprada per nobles i burgesos, augmentant el nombre de jornalers sense terra." },
+    { id: "v8_3", statement: "La 'Fam del Cotó' (1862-1865) va ser provocada per la manca de matèria primera durant la Guerra de Secessió nord-americana.", isTrue: true, exp: "Veritat! El bloqueig dels ports del sud dels EUA va encarir el cotó i va paralitzar les fàbriques catalanes." },
+    { id: "v8_4", statement: "La Llei de Mines de 1868 va prohibir la inversió de capital estranger en els jaciments miners espanyols.", isTrue: false, exp: "Fals! Va facilitar la compra i explotació de mines a companyies britàniques, franceses i belgues." },
+    { id: "v8_5", statement: "La plaga de la fil·loxera va destruir les vinyes catalanes a finals del segle XIX, provocant un fort conflicte pel contracte de rabassa morta.", isTrue: true, exp: "Veritat! L'arribada de la plaga des de França va arruïnar els conreus i va enfrontar rabassaires i propietaris." },
+    { id: "v8_6", statement: "La vaga de La Canadenca de 1919 va aconseguir que Espanya fos un dels primers països a aprovar per llei la jornada de 8 hores.", isTrue: true, exp: "Veritat! La gran vaga liderada per la CNT va forçar el govern a decretar la jornada màxima de 8 hores." }
+  ],
+
+  // 7. TEXT AMB PARAULA PERDUDES (MOT PERDUT)
+  motPerdut: {
+    title: "La Llei General de Ferrocarrils de 1855 i el Mercat Interior",
+    text: "La Llei de Ferrocarrils de 1855 va dissenyar una xarxa ___ amb centre a Madrid. Per accelerar les obres, l'Estat va concedir a les empreses privades la lliure importació de material de ___ sense pagar aranzels, mesura que va perjudicar la desenvolupament de la ___ nacional.",
+    blanks: [
+      { id: "m8_1", answer: "radial", options: ["radial", "circular", "perifèrica"] },
+      { id: "m8_2", answer: "ferro", options: ["ferro", "cotó", "fusta"] },
+      { id: "m8_3", answer: "siderúrgia", options: ["siderúrgia", "agricultura", "química"] }
+    ],
+    exp: "El traçat radial i la franquícia aranzelària al ferro estranger van marcar el desenvolupament del ferrocarril a Espanya."
+  }
+},
+9: {
+  id: 9,
+  title: "Capítol 9: El Món en Moviment: Canvis Demogràfics, Urbanització i Nova Societat de Classes (1800-1930)",
+  desc: "Banc ampliat de preguntes sobre la transició demogràfica, l'èxode rural, les transformacions urbanístiques de Barcelona, l'emigració a Amèrica i l'estructura de la societat de classes",
+  color: "bg-duoPurple",
+  available: true,
+
+  // 1. LÍNIA DEL TEMPS COMPLETA I AMPLIADA (13 ESDEVENIMENTS CLAU)
+  timeline: [
+    { id: "t9_1", text: "Model Demogràfic Antic", year: "1800-1850", icon: "fa-skull-crossbones", exp: "Elevada mortalitat per epidèmies (còlera, tifus) i crisis de subsistència amb natalitat alta." },
+    { id: "t9_2", text: "Llei de Llibertat Migratòria", year: "1853", icon: "fa-ship", exp: "Autorització legal per a l'emigració exterior cap a Amèrica (Argentina, Cuba, Brasil)." },
+    { id: "t9_3", text: "Epidèmia de Còlera i 1a Vaga General", year: "1854-1855", icon: "fa-biohazard", exp: "Crisi sanitària i paralització industrial a Barcelona per les condicions de vida i les selfactines." },
+    { id: "t9_4", text: "Aprovació del Pla Cerdà", year: "1859", icon: "fa-map-location-dot", exp: "Projecte d'ampliació i eixample urbà de Barcelona després de l'enderrocament de les muralles." },
+    { id: "t9_5", text: "Arrelament de l'Anarquisme Urbà i Rural", year: "1870", icon: "fa-hand-fist", exp: "Creixement de la consciència de classe entre el proletariat industrial i els jornalers latifundistes." },
+    { id: "t9_6", text: "Agregació de Municipis a Barcelona", year: "1897", icon: "fa-city", exp: "Annexió dels municipis del pla (Sant Martí, Gràcia, Sants, Sant Andreu) per absorbir el creixement." },
+    { id: "t9_7", text: "Inici de la Transició Demogràfica", year: "1900", icon: "fa-chart-line", exp: "Espanya arriba als 18,6 milions d'habitants amb una esperança de vida mitjana de 34,8 anys." },
+    { id: "t9_8", text: "Obertura de la Via Laietana", year: "1907", icon: "fa-road", exp: "Reforma interior del nucli antic de Barcelona per connectar l'Eixample directament amb el port." },
+    { id: "t9_9", text: "Acceleració de les Migracions Interiors", year: "1910-1920", icon: "fa-people-pull", exp: "Èxode rural massiu des del centre peninsular cap a Catalunya, Madrid i el País Basc." },
+    { id: "t9_10", text: "Vaga de La Canadenca", year: "1919", icon: "fa-bolt", exp: "Vaga del sector elèctric que va conquerir per llei la jornada laboral de 8 hores." },
+    { id: "t9_11", text: "Barris de Barraques a Barcelona", year: "1925", icon: "fa-house-crack", exp: "Proliferació de nucli infrahabitatges (Magòria, Montjuïc) per acollir l'onada d'immigrants." },
+    { id: "t9_12", text: "Exposició Internacional de 1929", year: "1929", icon: "fa-landmark-flag", exp: "Remodelació urbanística de la muntanya de Montjuïc i gran impuls als transports (metro, tramvia)." },
+    { id: "t9_13", text: "Consolidació del Model Modern", year: "1930", icon: "fa-hospital-user", exp: "Població de 23,6 milions, esperança de vida de 50 anys i alfabetització del 70%." }
+  ],
+
+  // 2. BANCO KAHOOT AMPLIAT (16 PREGUNTES GRADUADES PER DIFICULTAT)
+  kahoot: [
+    // --- NIVELL FÀCIL ---
+    {
+      type: 'classic',
+      question: "[FÀCIL] A quins països d'Amèrica llatina van emigrar majoritàriament els ciutadans espanyols a partir de 1853?",
+      options: [
+        { text: "Argentina, Cuba i Brasil", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Mèxic, Colòmbia i Xile", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Estats Units, Canadà i Perú", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Veneçuela, Equador i Bolívia", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "La llibertat migratòria de 1853 i la millora dels transports marítims van canalitzar l'emigració cap a Argentina, Cuba i Brasil."
+    },
+    {
+      type: 'classic',
+      question: "[FÀCIL] Quin percentatge aproximat de la població espanyola vivia al medi rural a l'inici del segle XX (1900)?",
+      options: [
+        { text: "Al voltant del 70%", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "El 30%", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "El 90%", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "El 50%", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "Cap al 1900, prop del 70% de la població residia al medi rural, abans del gran èxode cap a les ciutats industrials."
+    },
+    {
+      type: 'slider',
+      question: "[FÀCIL] Quants anys d'esperança de vida mitjana s'havien assolit a Espanya l'any 1930 (enfront dels 34,8 anys del 1900)?",
+      minYear: 30, maxYear: 65, targetYear: 50,
+      exp: "Gràcies a la reducció de la mortalitat infantil i les millores d'higiene urbana, l'esperança de vida va augmentar fins als 50 anys el 1930."
+    },
+    {
+      type: 'classic',
+      question: "[FÀCIL] Quin plànol urbanístic es va aprovar l'any 1859 per dissenyar l'ampliació de Barcelona un cop enderrocades les muralles?",
+      options: [
+        { text: "Pla Cerdà", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Pla Macià", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Pla Haussmann", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Pla Rovira i Trias", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "Ildefons Cerdà va dissenyar la trama en quadrícula de l'Eixample de Barcelona."
+    },
+
+    // --- NIVELL MITJÀ ---
+    {
+      type: 'multi',
+      question: "[MITJÀ] Quines d'aquestes malalties epidèmiques van frenar el descens de la mortalitat durant el segle XIX a Espanya?",
+      options: [
+        { id: 'k9_1', text: "Còlera", correct: true },
+        { id: 'k9_2', text: "Pesta negra medieval", correct: false },
+        { id: 'k9_3', text: "Tifus", correct: true },
+        { id: 'k9_4', text: "Tuberculosi", correct: true }
+      ],
+      exp: "Les epidèmies de còlera, tifus i tuberculosi, unides a les crisis de subsistència, van mantenir alta la mortalitat del segle XIX."
+    },
+    {
+      type: 'classic',
+      question: "[MITJÀ] Quin comportament demogràfic va diferenciar Catalunya de la resta de península durant el segle XIX?",
+      options: [
+        { text: "Va ser la primera regió a iniciar la transició al model demogràfic modern europeu", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Va patir un estancament demogràfic absolut sense cap creixement", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Va registrar la taxa de mortalitat infantil més alta de tot el continent", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Tota la seva població va emigrar massivament cap a Madrid", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "Catalunya va seguir abans que la resta de l'Estat les pautes europees gràcies a les seves transformacions agràries i industrials."
+    },
+    {
+      type: 'slider',
+      question: "[MITJÀ] Quin percentatge d'alfabetització femenina s'havia après a Espanya l'any 1930 (enfront del 25% del 1900)?",
+      minYear: 20, maxYear: 80, targetYear: 50,
+      exp: "L'alfabetització de les dones va passar del 25% el 1900 al 50% el 1930."
+    },
+    {
+      type: 'classic',
+      question: "[MITJÀ] Quina era la situació laboral de les dones de les classes baixes urbanes que s'incorporaven a les fàbriques?",
+      options: [
+        { text: "Compaginaven el treball industrial amb les tasques domèstiques a salaris molt inferiors als dels homes", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Tenien accés exclusiu als càrrecs de direcció i gerència fabril", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Estaven exemptes per llei de pagar impostos directes", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Rebien una pensió de jubilació garantida per l'Estat des dels 40 anys", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "Les dones treballadores patien una doble jornada laboral (casa i fàbrica) i una bretxa salarial acusada."
+    },
+
+    // --- NIVELL DIFÍCIL ---
+    {
+      type: 'classic',
+      question: "[DIFÍCIL] Quin procés territorial va permetre a Barcelona multiplicar la seva població a finals del segle XIX?",
+      options: [
+        { text: "L'annexió i agregació de municipis del pla com Sant Martí, Gràcia, Sants o Sant Andreu", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "La compra de terrenys a la província de Girona", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "La construcció d'illes artificials davant la costa del Maresme", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "La repatriació forçosa de tots els ciutadans residents a Filipines", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "L'any 1897 es va decretar l'agregació dels antics municipis independents per unificar l'espai urbà."
+    },
+    {
+      type: 'multi',
+      question: "[DIFÍCIL] Quines regions o comunitats van presentar un saldo migratori interior clarament positiu durant el primer terç del segle XX?",
+      options: [
+        { id: 'k9_5', text: "Catalunya", correct: true },
+        { id: 'k9_6', text: "Madrid", correct: true },
+        { id: 'k9_7', text: "Galícia i Extremadura", correct: false },
+        { id: 'k9_8', text: "País Basc", correct: true }
+      ],
+      exp: "Catalunya, Madrid, el País Basc i la Comunitat Valenciana van rebre els de fluxos de l'èxode rural."
+    },
+    {
+      type: 'slider',
+      question: "[DIFÍCIL] En quin any es van iniciar les grans obres d'obertura de la Via Laietana a Barcelona per connectar l'Eixample amb el port?",
+      minYear: 1895, maxYear: 1920, targetYear: 1907,
+      exp: "Les obres de la Via Laietana van començar el 1907 per reformar la ciutat vella."
+    },
+    {
+      type: 'classic',
+      question: "[DIFÍCIL] Quina ocupació feien aproximadament el 90% de les dones de les classes baixes urbanes que no treballaven al sector fabril?",
+      options: [
+        { text: "El servei domèstic", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "El funcionariat de correus", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "La mestria d'escola pública", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "El comerç ambulant d'antiguitats", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "El servei domèstic constituïa la font d'ocupació majoritària per a les dones jueves de les classes populars urbanes."
+    },
+
+    // --- NIVELL MOLT DIFÍCIL / EXCEL·LÈNCIA PAU ---
+    {
+      type: 'classic',
+      question: "[EXCEL·LÈNCIA PAU] Quins factors principals van accelerar la caiguda de la mortalitat urbana entre 1900 i 1930?",
+      options: [
+        { text: "La millora de la dieta, la canalització d'aigua potable i la construcció de xarxes de clavegueram", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "El descobriment immediat dels antibiòtics sintètics a totes les comarques rurals", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "La prohibició absoluta del consum de carn de porc a les zones industrials", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "La reducció de la feina a tres hores diàries per decret governamental", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "Les infraestructures d'higiene pública (aigua clara, clavegueres) van reduir dràsticament les infeccions intestinal."
+    },
+    {
+      type: 'multi',
+      question: "[EXCEL·LÈNCIA PAU] Com es va transformar la distribució de la població activa espanyola entre 1900 i 1930?",
+      options: [
+        { id: 'k9_9', text: "La població agrícola es va reduir del 70% a un 46%", correct: true },
+        { id: 'k9_10', text: "Les ciutats de més de 100.000 habitants van passar a acollir el 15% de la població total", correct: true },
+        { id: 'k9_11', text: "El 100% de la població activa va passar a treballar a la siderúrgia", correct: false },
+        { id: 'k9_12', text: "Va augmentar la demanda de serveis urbans (transports, comunicacions, sanitat)", correct: true }
+      ],
+      exp: "El primer terç del segle XX va suposar un canvi estructural en la distribució laboral i urbana de l'Estat."
+    },
+    {
+      type: 'classic',
+      question: "[EXCEL·LÈNCIA PAU] Quin efecte van tenir les desamortitzacions liberals (Mendizábal i Madoz) sobre la situació social del proletariat rural?",
+      options: [
+        { text: "Van empitjorar les seves condicions en privatitzar les terres comunals i suprimir els arrendaments tradicionals", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Van convertir automàticament tots els jornalers en petits propietaris rics", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Van erradicar per complet el fenomen del latifundisme al sud de la Península", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Van eliminar l'ús de la moneda als mercats agrícoles tradicionals", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "La privatització de comunals va privar la pagesia pobra dels recursos de llenya i conreu lliure, impulsant el radicalisme rural."
+    },
+    {
+      type: 'slider',
+      question: "[EXCEL·LÈNCIA PAU] Quina població registrada en milers d'habitants tenia la ciutat de Barcelona l'any 1930 (enfront dels 529 milers del 1900)?",
+      minYear: 600, maxYear: 1400, targetYear: 998,
+      exp: "L'any 1930, Barcelona fregava ja el milió d'habitants (998.000 hab.), fre fre amb Madrid (948.000 hab.)."
+    }
+  ],
+
+  // 3. XARXA DE CONCEPTES I PERSONATGES SOCIALS (XAFARDERIA AMPLIADA)
+  xafarderia: {
+    id: "canvis_demografics_xarxa",
+    title: "La Xarxa de les Transformacions Demogràfiques i Urbans",
+    desc: "Relaciona cada figura o fenomen amb el seu paper en la configuració de la societat de classes.",
+    center: "La Societat de Classes", centerRole: "Estructura Social i Urbanització (1800-1930)", icon: "fa-users-gear", color: "bg-duoPurple text-white",
+    slots: [
+      { id: "s1", label: "URBANISME DE L'EIXAMPLE", relation: "Enginyer dissenyador de la trama quadrada de Barcelona (1859)", correct: "Ildefons Cerdà", icon: "fa-map" },
+      { id: "s2", label: "PINTURA SOCIAL URBANA", relation: "Pintor del modernisme que retrata les desigualtats i la burgesia", correct: "Ramon Casas", icon: "fa-palette" },
+      { id: "s3", label: "PINTURA DEL PROLETARIAT", relation: "Artista que plasma els barris de barraques i la pobresa urbana", correct: "Isidre Nonell", icon: "fa-brush" },
+      { id: "s4", label: "PEDAGOGIA I ALFABETITZACIÓ", relation: "Fundador de la Institución Libre de Enseñanza (ILE)", correct: "Giner de los Ríos", icon: "fa-graduation-cap" },
+      { id: "s5", label: "FEMINISME I DRETS", relation: "Escriptora i defensora de la millora educativa i legal de les dones", correct: "Concepción Arenal", icon: "fa-venus" },
+      { id: "s6", label: "REFORMA AGRIANA I REVOLTA", relation: "Líder de les insurreccions de jornalers a Andalusia (1861)", correct: "Pérez del Álamo", icon: "fa-tractor" }
+    ],
+    chars: [
+      { name: "Ildefons Cerdà", role: "Enginyer i Urbanista" },
+      { name: "Ramon Casas", role: "Pintor Modernista" },
+      { name: "Isidre Nonell", role: "Pintor de la Marginalitat" },
+      { name: "Giner de los Ríos", role: "Pedagog i Filòsof" },
+      { name: "Concepción Arenal", role: "Pensadora i Jurista" },
+      { name: "Pérez del Álamo", role: "Dirigent Jornaler" }
+    ]
+  },
+
+  // 4. PARELLES DE CONCEPTES (CONECTA AMPLIAT - 8 PARELLES)
+  conecta: [
+    { id: "c9_1", left: "Transició Demogràfica", right: "Pas progressiu d'un règim de mortalitat/natalitat altes a taxes baixes modernes", exp: "Procés iniciat a Catalunya al s. XIX i a la resta d'Espanya al s. XX." },
+    { id: "c9_2", left: "Èxode Rural", right: "Migració massiva de la pagesia des del camp cap a les ciutats industrials", exp: "Va reduir la població activa agrària del 70% al 46% el 1930." },
+    { id: "c9_3", left: "Servi Domèstic", right: "Ocupació majoritària (90%) de les dones de classe baixa no fabrils", exp: "Mostra de la jerarquia social i de les poques opcions laborals femenines." },
+    { id: "c9_4", left: "Pla Cerdà (1859)", right: "Projecte d'Eixample de Barcelona dissenyat en illa ortogonal", exp: "Va transformar la ciutat un cop enderrocades les muralles militars." },
+    { id: "c9_5", left: "Emigració a Ultramar", right: "Sortida de població cap a Argentina, Cuba i Brasil a partir de 1853", exp: "Desencadenada pel desequilibri entre el creixement demogràfic i els recursos." },
+    { id: "c9_6", left: "Proletariat Industrial", right: "Nova classe treballadora sotmesa a la disciplina fabril i sous migrats", exp: "Base de l'arrelament del sindicalisme i de l'anarquisme a Catalunya." },
+    { id: "c9_7", left: "Via Laietana (1907)", right: "Gran artèria urbana oberta al nucli antic de Barcelona per millorar el trànsit", exp: "Exemple de reforma interior i destrucció de trama medieval." },
+    { id: "c9_8", left: "Doble Jornada Laboral", right: "Càrrega de feina domèstica i fabril suportada per les dones treballadores", exp: "Situació de precarietat agregada per la diferència salarial." }
+  ],
+
+  // 5. VERDADER O FALS (VERITAT AMPLIAT - 8 DECLARACIONS)
+  veritat: [
+    { id: "v9_1", statement: "La població espanyola va créixer ràpidament durant el segle XIX al mateix ritme que a Gran Bretanya o Alemanya.", isTrue: false, exp: "Fals! El creixement va ser molt més lent degut a la persistència d'epidèmies i fams." },
+    { id: "v9_2", statement: "L'any 1930, l'esperança de vida a Espanya havia augmentat fins als 50 anys d'edat.", isTrue: true, exp: "Veritat! Les millores en aigua potable, clavegueram i alimentació van eleva l'esperança de vida des dels 34,8 anys del 1900." },
+    { id: "v9_3", statement: "A l'inici del segle XX (1900), més del 80% de les dones espanyoles sabien llegir i escriure.", isTrue: false, exp: "Fals! L'any 1900 l'alfabetització femenina era de només el 25%." },
+    { id: "v9_4", statement: "L'any 1897 es va decretar l'agregació a Barcelona de municipis veïns com Gràcia, Sants o Sant Martí.", isTrue: true, exp: "Veritat! Aquesta mesura va unificar l'àrea urbana de l'Eixample." },
+    { id: "v9_5", statement: "Les migracions interiors del primer terç del segle XX van tenir un saldo positiu a regions com Galícia i Extremadura.", isTrue: false, exp: "Fals! Aquestes zones van ser emissores de població; el saldo positiu va ser per a Catalunya, Madrid i País Basc." },
+    { id: "v9_6", statement: "La Constitució i les lleis del segle XIX atorgaven a la dona plena igualtat jurídica i independència econòmica respecte al marit.", isTrue: false, exp: "Fals! La dona estava sotmesa legalment a la tutel·la del pare o del marit per a qualsevol decisió." },
+    { id: "v9_7", statement: "El primer terç del segle XX va veure la introducció del servei de tramvia, metro i l'enllumenat públic a gas/electricitat a les ciutats.", isTrue: true, exp: "Veritat! Va ser l'etapa de modernització de les infraestructures urbanes." },
+    { id: "v9_8", statement: "A Catalunya la taxa de natalitat va descendir abans i més intensivament que a la resta de l'Estat espanyol.", isTrue: true, exp: "Veritat! A causa de la major urbanització i incorporació de la dona al treball fabril." }
+  ],
+
+  // 6. TEXT AMB PARAULA PERDUDES (MOT PERDUT)
+  motPerdut: {
+    title: "La Transició Demogràfica i l'Urbanisme a Catalunya",
+    text: "Durant el primer terç del segle XX, Espanya va passar d'una població majoritàriament ___ a un procés d'urbanització accelerat. A Barcelona, l'enderrocament de les muralles va permetre la construcció de l'___ segons el projecte d'Ildefons Cerdà, mentre que l'any 1897 es va produir l'___ de municipis pla com Gràcia o Sant Martí.",
+    blanks: [
+      { id: "m9_1", answer: "rural", options: ["rural", "industrial", "marítima"] },
+      { id: "m9_2", answer: "Eixample", options: ["Eixample", "Port", "Barri Gòtic"] },
+      { id: "m9_3", answer: "agregació", options: ["agregació", "venda", "destrucció"] }
+    ],
+    exp: "L'èxode rural i l'expansió urbanística van transformar Barcelona en la gran metropoli industrial de la Mediterrània."
+  }
+},
+10: {
+id: 10,
+  title: "Capítol 10: Lluita de Classes: Anarquisme, Socialisme i Primers Feminismes (1840-1923)",
+  desc: "Banc de preguntes sobre els orígens del moviment obrer, les diferències entre anarquisme i socialisme, la vaga de les selfactines, la Vaga de La Canadenca, el pistolerisme i la condició de la dona",
+  color: "bg-duoRed",
+  available: true,
+
+  // 1. LÍNIA DEL TEMPS COMPLETA (14 ESDEVENIMENTS CLAU)
+  timeline: [
+    { id: "t10_1", text: "Societat de Teixidors de Cotó", year: "1840", icon: "fa-users-gears", exp: "Naixement de la primera associació de socors mutus i protecció obrera a Barcelona." },
+    { id: "t10_2", text: "Vaga de les Selfactines i Vaga General", year: "1854-1855", icon: "fa-users-slash", exp: "Protesta contra les filadores mecàniques que va desembocar en la primera vaga general d'Espanya." },
+    { id: "t10_3", text: "Sindicat Les Tres Classes de Vapor", year: "1868", icon: "fa-industry", exp: "Creació del gran sindicat cotoner català que unificava teixidors, filadors i jornalers." },
+    { id: "t10_4", text: "Congrés Obrer de Barcelona i FRE", year: "1870", icon: "fa-hand-fist", exp: "Fundació de la Federació Regional Espanyola (FRE) de la I Internacional (AIT)." },
+    { id: "t10_5", text: "Clandestinitat de la I Internacional", year: "1874", icon: "fa-user-ninja", exp: "I·legalització del moviment obrer pel cop d'Estat de Pavía i inici de la radicalització anarquista." },
+    { id: "t10_6", text: "Fundació del PSOE per Pablo Iglesias", year: "1879", icon: "fa-landmark-flag", exp: "Creació del Partit Socialista Obrer Espanyol a Madrid d'orientació marxista." },
+    { id: "t10_7", text: "Llei d'Associacions i Fundació UGT", year: "1887-1888", icon: "fa-building-ngo", exp: "Legalització de sindicats i fundació de la Unión General de Trabajadores a Barcelona." },
+    { id: "t10_8", text: "1 de Maig i Jornada de 8 Hores", year: "1890", icon: "fa-calendar-day", exp: "Primera celebració de la Diada dels Treballadors per reclamar la jornada laboral de 8 hores." },
+    { id: "t10_9", text: "Atemptat del Liceu i Processos de Montjuïc", year: "1893-1896", icon: "fa-bomb", exp: "Atac terrorista de l'Acció Directa i dura repressió militar contra l'anarquisme." },
+    { id: "t10_10", text: "Assassinat de Cánovas del Castillo", year: "1897", icon: "fa-skull", exp: "Execució del president del govern per l'anarquista Michele Angiolillo com a venjança de Montjuïc." },
+    { id: "t10_11", text: "Solidaritat Obrera i Fundació de la CNT", year: "1907-1910", icon: "fa-hands-holding-circle", exp: "Naixement de la Confederació Nacional del Treball d'orientació anarcosindicalista." },
+    { id: "t10_12", text: "Vaga de La Canadenca", year: "1919", icon: "fa-bolt", exp: "Vaga històrica del sector elèctric a Barcelona que va conquerir per llei la jornada laboral de 8 hores." },
+    { id: "t10_13", text: "Epoca del Pistolerisme", year: "1919-1923", icon: "fa-gun", exp: "Violència creuada entre el Sindicat Lliure de la patronal, el Sindicat Únic de la CNT i la policia." },
+    { id: "t10_14", text: "Assassinat de Salvador Seguí", year: "1923", icon: "fa-person-falling-burst", exp: "Execució del dirigent anarcosindicalista 'El Noi del Sucre' poc abans del cop de Primo de Rivera." }
+  ],
+
+  // 2. BANCO KAHOOT GRADUAT PER DIFICULTAT (16 PREGUNTES)
+  kahoot: [
+    // --- NIVELL FÀCIL ---
+    {
+      type: 'classic',
+      question: "[FÀCIL] Quina organització socialista va fundar Pablo Iglesias a Madrid l'any 1879?",
+      options: [
+        { text: "PSOE", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "CNT", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "FRE de l'AIT", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Solidaritat Obrera", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "Pablo Iglesias va fundar el PSOE el 1879 i posteriorment el sindicat UGT a Barcelona el 1888."
+    },
+    {
+      type: 'classic',
+      question: "[FÀCIL] Quin va ser el principal sindicat anarcosindicalista fundat a Barcelona l'any 1910?",
+      options: [
+        { text: "CNT (Confederació Nacional del Treball)", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "UGT (Unió General de Treballadors)", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Sindicat Lliure", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Les Tres Classes de Vapor", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "La CNT va esdevenir el gran sindicat de masses de la classe treballadora a Catalunya."
+    },
+    {
+      type: 'slider',
+      question: "[FÀCIL] Quantes hores màximes de jornada laboral es van aconseguir decretar per llei després de la Vaga de La Canadenca el 1919?",
+      minYear: 4, maxYear: 14, targetYear: 8,
+      exp: "Espanya va ser un dels primers països del món a establir per llei la jornada laboral de 8 hores."
+    },
+    {
+      type: 'classic',
+      question: "[FÀCIL] Com es deia el fenomen d'atemptats i assassinats creuats entre pistolers de la patronal i radicals anarquistes a Barcelona (1919-1923)?",
+      options: [
+        { text: "Pistolerisme", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Luddisme", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Caciquisme", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Carlisme", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "El pistolerisme va ser l'etapa de violència social extrema organitzada pel Sindicat Lliure i la policia contra la CNT."
+    },
+
+    // --- NIVELL MITJÀ ---
+    {
+      type: 'multi',
+      question: "[MITJÀ] Quines característiques definien la condició social i legal de les dones a l'Espanya del segle XIX?",
+      options: [
+        { id: 'k10_1', text: "Dependència jurídica total del marit o pare per a decisions econòmiques", correct: true },
+        { id: 'k10_2', text: "Salaris significativament inferiors als dels homes per la mateixa feina", correct: true },
+        { id: 'k10_3', text: "Accés ple al sufragi polític des de la Constitució de 1876", correct: false },
+        { id: 'k10_4', text: "Doble jornada laboral compaginant el treball fabril/domèstic amb la casa", correct: true }
+      ],
+      exp: "Les dones patiment discriminació legal (Codi Civil), bretxa salarial i doble jornada laboral."
+    },
+    {
+      type: 'classic',
+      question: "[MITJÀ] Quin nom va rebre la destrucció de màquines filadores a Barcelona l'any 1854 per por a la pèrdua de llocs de treball?",
+      options: [
+        { text: "Conflicte de les Selfactines", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Motí de les Quintes", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Setmana Tràgica", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Aixecament de la Jamància", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "Les selfactines eren filadores automàtiques que requerien menys mà d'obra i van motivar la Vaga General de 1855."
+    },
+    {
+      type: 'slider',
+      question: "[MITJÀ] En quin any es va celebrar el Congrés Obrer de Barcelona que va decidir l'adhesió a la I Internacional (AIT) i crear la FRE?",
+      minYear: 1860, maxYear: 1885, targetYear: 1870,
+      exp: "El Congrés de 1870 va estructurar l'internacionalisme a Espanya amb majoria anarquista."
+    },
+    {
+      type: 'classic',
+      question: "[MITJÀ] Quina era la principal diferència estratègica entre l'Anarcosindicalisme i l'Acció Directa (anarco-comunisme)?",
+      options: [
+        { text: "L'anarcosindicalisme prioritzava la lluita de masses organitzada en sindicats; l'acció directa utilitzava la violència i la propaganda pel fet", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "L'anarcosindicalisme volia presentar-se a les eleccions generals del sistema canovista", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "L'acció directa defensava la restauració del poder absolut de l'Església Catòlica", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Tots dos grups volien fusionar-se immediatament amb el Partit Conservador de Cánovas", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "L'anarcosindicalisme (sindicat de masses, vaga) s'oposava a la via terrorista individual de l'acció directa."
+    },
+
+    // --- NIVELL DIFÍCIL ---
+    {
+      type: 'classic',
+      question: "[DIFÍCIL] Quin dirigent anarcosindicalista, conegut com 'El Noi del Sucre', va ser assassinat per pistolers de la patronal el març de 1923?",
+      options: [
+        { text: "Salvador Seguí", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Francesc Layret", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Anselmo Lorenzo", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Pablo Iglesias", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "Salvador Seguí va ser el gran secretari general de la CNT que defensava el sindicalisme negociador i de formació cultural."
+    },
+    {
+      type: 'multi',
+      question: "[DIFÍCIL] Quins fets violents de la dècada de 1890 van desencadenar els Processos de Montjuïc i la Llei Antiterrorista?",
+      options: [
+        { id: 'k10_5', text: "L'atemptat contra el general Martínez Campos a la Gran Via (1893)", correct: true },
+        { id: 'k10_6', text: "La bomba del Gran Teatre del Liceu llançada per Santiago Salvador (1893)", correct: true },
+        { id: 'k10_7', text: "L'assassinat del rei Alfons XII al Palau Reial", correct: false },
+        { id: 'k10_8', text: "La bomba contra la processó del Corpus Christi al carrer Canvis Nous (1896)", correct: true }
+      ],
+      exp: "Aquests atemptats van provocar una repressió indisriminada a Montjuïc contra tot el moviment obrer català."
+    },
+    {
+      type: 'slider',
+      question: "[DIFÍCIL] Quin any va tenir lloc la Vaga de La Canadenca que va paralitzar l'electricitat i l'aigua de Barcelona durant 44 dies?",
+      minYear: 1910, maxYear: 1925, targetYear: 1919,
+      exp: "La vaga de 1919 a la companyia Riegos y Fuerzas del Ebro (La Canadenca) va ser un model d'organització sindical."
+    },
+    {
+      type: 'classic',
+      question: "[DIFÍCIL] Quina dirigent anarquista i feminista va destacar a Barcelona per l'organització de les dones treballadores i la revista 'El Productor'?",
+      options: [
+        { text: "Teresa Claramunt", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Concepción Arenal", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Federica Montseny", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Emilia Pardo Bazán", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "Teresa Claramunt va ser una de les pioneres de l'anarcofeminisme i de la vaga de teixidores a Sabadell."
+    },
+
+    // --- NIVELL MOLT DIFÍCIL / EXCEL·LÈNCIA PAU ---
+    {
+      type: 'classic',
+      question: "[EXCEL·LÈNCIA PAU] Quin advocat laboralista i polític republicà va ser assassinat el 1920 quan anava a defensar els dirigents de la CNT detinguts?",
+      options: [
+        { text: "Francesc Layret", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Alejandro Lerroux", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Lluís Companys", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Eduardo Dato", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "Francesc Layret, defensor acèrrim dels drets dels treballadors, va ser afusellat per pistolers del Sindicat Lliure."
+    },
+    {
+      type: 'multi',
+      question: "[EXCEL·LÈNCIA PAU] Quins factors principals van diferenciar la implantació territorial del Socialisme (PSOE/UGT) i de l'Anarquisme (CNT/FRE) a Espanya?",
+      options: [
+        { id: 'k10_9', text: "El Socialisme va tenir el seu nucli fort a Madrid, Biscaia i Astúries", correct: true },
+        { id: 'k10_10', text: "L'Anarquisme va predominar clarament entre el proletariat industrial català i els jornalers andalusos", correct: true },
+        { id: 'k10_11', text: "L'Anarquisme va participar activament en totes les eleccions del tornisme canovista", correct: false },
+        { id: 'k10_12', text: "El Socialisme defensava la creació d'un partit polític de classe per conquerir el poder de l'Estat", correct: true }
+      ],
+      exp: "El socialisme seguia la via marxista (partit i acció política) mentre l'anarquisme rebutjava l'Estat i l'electoralisme."
+    },
+    {
+      type: 'slider',
+      question: "[EXCEL·LÈNCIA PAU] Quin any va aprovar el govern la Llei de la Cadena i la Llei de Fugues utilitzada per la policia per executar sumaríssimament els anarquistes detinguts?",
+      minYear: 1915, maxYear: 1925, targetYear: 1921,
+      exp: "La Llei de Fugues de 1921 permetia a la policia disparar als detinguts al·legant que intentaven fugir."
+    },
+    {
+      type: 'classic',
+      question: "[EXCEL·LÈNCIA PAU] Quin paper van tenir les Cases del Poble creades pel PSOE des de la dècada de 1890?",
+      options: [
+        { text: "Eren seus d'agrupació política, ateneus d'instrucció laica, alfabetització i cooperativa per als obrers", color: "bg-duoGreen hover:bg-green-600 border-duoGreenDark text-white", correct: true },
+        { text: "Eren convents religiosos destinats a acollir capellans sense parròquia", color: "bg-duoBlue hover:bg-blue-600 border-duoBlueDark text-white", correct: false },
+        { text: "Eren oficines de recaptació d'impostos de la Hisenda estatal", color: "bg-duoRed hover:bg-red-600 border-duoRedDark text-white", correct: false },
+        { text: "Eren casernes militars per al reclutament de quintes de guerra", color: "bg-duoYellow hover:bg-amber-500 border-duoYellowDark text-slate-900", correct: false }
+      ],
+      exp: "Les Cases del Poble van complir una tasca essencial d'alfabetització, formació cultural i cohesió social obrera."
+    }
+  ],
+
+  // 3. XARXA DE CONCEPTES I PERSONATGES (XAFARDERIA AMPLIADA)
+  xafarderia: {
+    id: "moviment_obrer_xarxa",
+    title: "La Xarxa dels Límits i Victòries de la Lluita Obrera",
+    desc: "Relaciona cada figura amb la seva aportació a la història del moviment sindical i feminista.",
+    center: "El Moviment Obrer", centerRole: "Lluita de Classes i Emancipació (1840-1923)", icon: "fa-hand-fist", color: "bg-duoRed text-white",
+    slots: [
+      { id: "s1", label: "FUNDADOR DEL SOCIALISME", relation: "Fundador del PSOE (1879) i del sindicat UGT (1888)", correct: "Pablo Iglesias", icon: "fa-landmark-flag" },
+      { id: "s2", label: "ANARCOSINDICALISME CATALÀ", relation: "Secretari general de la CNT i líder de La Canadenca", correct: "Salvador Seguí", icon: "fa-users" },
+      { id: "s3", label: "PIONERA ANARCOFEMINISTA", relation: "Líder obrera, teixidora i organitzadora de vagues femenines", correct: "Teresa Claramunt", icon: "fa-venus" },
+      { id: "s4", label: "ADVOCAT DELS TREBALLADORS", relation: "Advocat republicà assassinat pel pistolerisme el 1920", correct: "Francesc Layret", icon: "fa-scale-balanced" },
+      { id: "s5", label: "PROPAGANDISTA INTERNACIONAL", relation: "Enviat de Bakunin que va introduir l'anarquisme a Espanya (1868)", correct: "Giuseppe Fanelli", icon: "fa-globe" },
+      { id: "s6", label: "PENSADORA SOCIAL I DRETS", relation: "Jurista i visitadora de presons defensora dels drets de la dona", correct: "Concepción Arenal", icon: "fa-book-open" }
+    ],
+    chars: [
+      { name: "Pablo Iglesias", role: "Dirigent Socialista" },
+      { name: "Salvador Seguí", role: "Dirigent Anarcosindicalista" },
+      { name: "Teresa Claramunt", role: "Líder Anarcofeminista" },
+      { name: "Francesc Layret", role: "Advocat Laboralista" },
+      { name: "Giuseppe Fanelli", role: "Anarquista Italià" },
+      { name: "Concepción Arenal", role: "Penitenciarista i Pensadora" }
+    ]
+  },
+
+  // 4. PARELLES DE CONCEPTES (CONECTA AMPLIAT - 8 PARELLES)
+  conecta: [
+    { id: "c10_1", left: "Les Tres Classes de Vapor (1868)", right: "Gran sindicat del tèxtil català que unificava teixidors, filadors i jornalers", exp: "Exemple de la primera consolidació sindical sectorial a Barcelona." },
+    { id: "c10_2", left: "Acció Directa (Propaganda pel fet)", right: "Estratègia terrorista individual (bombes, atemptats) de l'anarco-comunisme", exp: "Va provocar els atemptats del Liceu, Corpus i assassinats de polítics." },
+    { id: "c10_3", left: "Vaga de La Canadenca (1919)", right: "Protesta del sector elèctric que va conquerir per llei la jornada de 8 hores", exp: "Gran victòria organitzativa de la CNT a Catalunya." },
+    { id: "c10_4", left: "Sindicat Lliure", right: "Organització finançada per la patronal per assassinar dirigents de la CNT", exp: "Protagonista de la violència del Pistolerisme a Barcelona." },
+    { id: "c10_5", left: "Cases del Poble", right: "Ateneus d'instrucció, alfabetització i cooperativa del PSOE", exp: "Centres de trobada i cultura per a la classe treballadora." },
+    { id: "c10_6", left: "Processos de Montjuïc (1896)", right: "Judici militar i execució d'anarquistes després de la bomba del Corpus", exp: "Desencadenà l'assassinat de Cánovas del Castillo el 1897." },
+    { id: "c10_7", left: "Llicència Marital", right: "Permís legal del marit indispensable perquè la dona pugués treballar o comerciar", exp: "Exemple de la submissió jurídica femenina al Codi Civil de 1889." },
+    { id: "c10_8", left: "Llei de Fugues (1921)", right: "Mecanisme policial per afusellar detinguts simulant un intent d'evasió", exp: "Eina de repressió estatal durant el pistolerisme." }
+  ],
+
+  // 5. VERDADER O FALS (VERITAT AMPLIAT - 8 DECLARACIONS)
+  veritat: [
+    { id: "v10_1", statement: "La Vaga de les Selfactines de 1854 va ser provocada per la introducció de filadores mecàniques.", isTrue: true, exp: "Exacte! Els obrers temien perdre llocs de feina per l'automatització." },
+    { id: "v10_2", statement: "El PSOE i la UGT van ser fundats originàriament a la ciutat de Barcelona.", isTrue: false, exp: "Fals! El PSOE es va fundar a Madrid (1879), tot i que la UGT sí que va néixer a Barcelona (1888)." },
+    { id: "v10_3", statement: "Espanya va ser un dels primers països del món a decretar per llei la jornada màxima de 8 hores el 1919.", isTrue: true, exp: "Veritat! Després de la triumphant Vaga de La Canadenca dirigida per la CNT." },
+    { id: "v10_4", statement: "L'anarquisme va ser el corrent sindical majoritari entre els treballadors industrials de Madrid i Biscaia.", isTrue: false, exp: "Fals! En aquestes zones va predominar el socialisme (PSOE/UGT); l'anarquisme dominava a Catalunya i Andalusia." },
+    { id: "v10_5", statement: "El Codi Civil de 1889 atorgava a les dones casades plena autonomia per administrar el seu patrimoni.", isTrue: false, exp: "Fals! La dona necessitava la llicència marital del marit per a qualsevol gestió econòmica." },
+    { id: "v10_6", statement: "Salvador Seguí ('El Noi del Sucre') defensava la necessitat d'alfabetitzar i formar culturalment els obrers abans de la revolució.", isTrue: true, exp: "Veritat! Seguí considerava la cultura i l'educació eines indispensables d'emancipació." },
+    { id: "v10_7", statement: "El Sindicat Lliure era una organització revolucionària d'estricta ideologia marxista.", isTrue: false, exp: "Fals! Era un grup de xoc pistolers finançat per la patronal i la policia contra la CNT." },
+    { id: "v10_8", statement: "La Llei d'Associacions de 1887 va permetre la legalització dels sindicats i partits obrers durant el govern liberal de Sagasta.", isTrue: true, exp: "Veritat! Aquesta llei va treure el moviment obrer de la clandestinitat." }
+  ],
+
+  // 6. TEXT AMB PARAULA PERDUDES (MOT PERDUT)
+  motPerdut: {
+    title: "Anarquisme, Socialisme i la Jornada de 8 Hores",
+    text: "El moviment obrer espanyol es va dividir entre el corrent marxista o ___, que va fundar el PSOE i la UGT, i el corrent ___, que va crear la CNT a Barcelona. L'any 1919, la gran Vaga de ___ va aconseguir conquerir per llei la jornada laboral de ___ hores.",
+    blanks: [
+      { id: "m10_1", answer: "socialista", options: ["socialista", "carlista", "absolutista"] },
+      { id: "m10_2", answer: "anarquista", options: ["anarquista", "monàrquic", "militar"] },
+      { id: "m10_3", answer: "La Canadenca", options: ["La Canadenca", "les Selfactines", "la Jamància"] },
+      { id: "m10_4", answer: "8", options: ["8", "12", "14"] }
+    ],
+    exp: "La divisió ideològica entre anarquistes i socialistes va marcar la història sindical fins a la II República."
+  }
+},
  };
  
  // Funció d'extracció d'elements aleatoris
